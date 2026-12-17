@@ -1,0 +1,4 @@
+﻿run_accession	sample_accession	collection_date	first_public	fastq_ftp	fastq_bytes	sample_title	library_strategy
+SRR27478758	SAMN39321129	2023-07	2025-02-02	ftp.sra.ebi.ac.uk/vol1/fastq/SRR274/058/SRR27478758/SRR27478758_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR274/058/SRR27478758/SRR27478758_2.fastq.gz	5836680952;6127157915	MIMS Environmental/Metagenome sample from aquatic metagenome	WGA
+SRR27478756	SAMN39321131	2023-07	2025-02-02	ftp.sra.ebi.ac.uk/vol1/fastq/SRR274/056/SRR27478756/SRR27478756_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR274/056/SRR27478756/SRR27478756_2.fastq.gz	4908113307;5126539556	MIMS Environmental/Metagenome sample from aquatic metagenome	WGA
+SRR27478757	SAMN39321130	2023-07	2025-02-02	ftp.sra.ebi.ac.uk/vol1/fastq/SRR274/057/SRR27478757/SRR27478757_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR274/057/SRR27478757/SRR27478757_2.fastq.gz	5890392801;6346623901	MIMS Environmental/Metagenome sample from aquatic metagenome	WGA
